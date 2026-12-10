@@ -1,2 +1,1 @@
-- Updates no longer need a GitHub token. The app checks here every few hours and updates itself.
-- Download `MelvorToolbox.exe` below if you don't have the app yet.
+- New theme: **Abyssal**. Near-black depths with sea-green and violet glows. Pick it from the theme dots in the dashboard settings.
