@@ -1,4 +1,2 @@
-First release on GitHub.
-
-- Download `MelvorToolbox.exe` below and run it.
-- After this, the app updates itself from here. It needs your GitHub token, see the README.
+- Updates no longer need a GitHub token. The app checks here every few hours and updates itself.
+- Download `MelvorToolbox.exe` below if you don't have the app yet.
