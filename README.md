@@ -11,14 +11,23 @@ A companion app for Melvor Idle 2. It reads your save and the game data and show
 
 The app checks this repo every few hours and downloads new versions by itself. When one is ready you'll see **Restart to update**.
 
-Because this repo is private, the app needs your own GitHub token to see it:
+Because this repo is private, the app needs a GitHub token to see it. The token stays on your own PC.
 
-1. Accept the invite to this repo (it comes by email, or under your GitHub notifications).
-2. Go to <https://github.com/settings/personal-access-tokens/new>.
-3. Give it a name like `Melvor Toolbox`, and set **Expiration** to the longest it allows.
-4. Under **Repository access**, choose **Only select repositories** and pick `Nagroo/melvor-toolbox`.
-5. Under **Permissions → Repository permissions**, set **Contents** to **Read-only**. Leave everything else alone.
-6. Click **Generate token** and copy it.
-7. In the app, open **Settings → Updates**, paste it into **Your GitHub token**, and click **Save**.
+### Friends (added to this repo)
 
-The token stays on your own PC. When it expires, make a new one the same way and paste it in.
+1. Accept the invite to this repo. It comes by email, or under your GitHub notifications.
+2. Go to <https://github.com/settings/tokens/new>. This makes a **classic** token. GitHub's newer token type can't reach a repo you were only invited to.
+3. **Note:** `Melvor Toolbox`. **Expiration:** pick the longest you're comfortable with.
+4. Tick only the **repo** box, then click **Generate token** and copy it.
+5. In the app, open **Settings → Updates**, paste it into **Your GitHub token**, and click **Save**.
+
+The **repo** box is the only way GitHub lets a classic token read a private repo, and it also covers your own private repos, so keep the token to yourself.
+
+### Owner (Nagroo)
+
+1. Go to <https://github.com/settings/personal-access-tokens/new>.
+2. Name it `Melvor Toolbox`. Under **Repository access**, choose **Only select repositories** and pick `melvor-toolbox`.
+3. Under **Repository permissions**, set **Contents** to **Read-only**, then generate and copy it.
+4. Paste it into **Settings → Updates → Your GitHub token** in the app.
+
+When a token expires, the app says so in Settings. Make a new one the same way and paste it in.
