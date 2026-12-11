@@ -1,1 +1,3 @@
-- New theme: **Abyssal**. Near-black depths with sea-green and violet glows. Pick it from the theme dots in the dashboard settings.
+Built from 68cd509.
+
+Manual build
